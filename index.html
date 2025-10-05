@@ -1,0 +1,243 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FiveM Elite Haven</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                fontFamily: {
+                    sans: ['Inter', 'ui-sans-serif', 'system-ui'],
+                },
+                extend: {
+                    colors: {
+                        primary: {
+                            500: '#6b21a8',
+                            600: '#581c87',
+                        },
+                        accent: {
+                            500: '#ec4899', 
+                            600: '#db2777',
+                        }
+}
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background: linear-gradient(135deg, #1e1b4b 0%, #4b5563 100%);
+        }
+.vignette {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(ellipse at center, rgba(0,0,0,0) 60%, rgba(0,0,0,0.4) 100%);
+            pointer-events: none;
+            z-index: 1;
+        }
+        .glass-card {
+            background: linear-gradient(135deg, rgba(107, 33, 168, 0.2) 0%, rgba(236, 72, 153, 0.2) 100%);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-radius: 16px;
+            border: 1px solid rgba(236, 72, 153, 0.3);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        }
+h1, h2, h3, p, span, div, a {
+            text-shadow: 0 0 8px rgba(255, 255, 255, 0.3);
+        }
+        
+        .text-accent-500, .text-primary-600 {
+            text-shadow: 0 0 12px currentColor;
+        }
+</style>
+</head>
+<body class="font-sans bg-gray-100 min-h-screen">
+    <div class="vignette"></div>
+    <div class="fixed inset-0 bg-gradient-to-br from-primary-500/10 via-accent-500/10 to-gray-900/50 z-0"></div>
+<!-- Navigation Bar -->
+    <nav class="fixed w-full z-50 bg-gray-900 bg-opacity-80 backdrop-filter backdrop-blur-md border-b border-gray-700">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <span class="text-white text-xl font-bold"></span>
+                </div>
+<div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-white hover:text-accent-500 transition duration-300">Domů</a>
+                    <a href="about.html" class="text-white hover:text-accent-500 transition duration-300">O Nás</a>
+                    <a href="rules.html" class="text-white hover:text-accent-500 transition duration-300">Pravidla</a>
+                    <a href="faq.html" class="text-white hover:text-accent-500 transition duration-300">FAQ</a>
+</div>
+<div>
+                
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <div class="relative bg-gray-800 text-white h-screen flex items-center justify-center overflow-hidden pt-20" style="text-shadow: 0 0 8px rgba(255,255,255,0.3);">
+        <!-- Background image -->
+        <div class="absolute inset-0">
+            <img src="https://huggingface.co/spaces/lxxroy/fivem-elite-haven/resolve/main/images/gta-online-doomsdayheist-artwork-png.png" 
+                 alt="GTA Heist Background" 
+                 class="w-full h-full object-cover opacity-30">
+            <div class="absolute inset-0 bg-gradient-to-b from-gray-900/80 to-gray-900/90"></div>
+        </div>
+        <!-- Background pattern -->
+        <div class="absolute inset-0 opacity-10" style="background-image: url('https://grainy-gradients.vercel.app/noise.svg');"></div>
+<div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-4xl mx-auto text-center">
+<h1 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">Vítejte na <span class="text-accent-500">Evernity</span></h1>
+                <p class="text-base md:text-lg opacity-90 mb-10 max-w-2xl mx-auto">Zažíjte nejlepší zážitek na našem FiveM Roleplay serveru! Máme custom scripty, custom heisty a illegalní scripty! Neváhejte se připojit na discord!</p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="fivem://connect/server-address" class="bg-accent-500 hover:bg-accent-600 text-white font-bold py-4 px-8 rounded-lg flex items-center justify-center transition duration-300 transform hover:scale-105">
+                        <i data-feather="play" class="w-5 h-5 mr-2"></i> Připojit se
+</a>
+                    <a href="https://discord.gg/vN2J3ar9Ct" target="_blank" class="bg-white hover:bg-gray-100 text-primary-600 font-bold py-4 px-8 rounded-lg flex items-center justify-center transition duration-300 transform hover:scale-105">
+                        <i data-feather="message-circle" class="w-5 h-5 mr-2"></i> Discord
+</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Features Section -->
+    <div class="py-20 bg-gray-800" style="text-shadow: 0 0 8px rgba(255,255,255,0.2);">
+<div class="container mx-auto px-6">
+            <h2 class="text-2xl font-bold text-center text-primary-600 mb-16">Proč si vybrat náš server?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="glass-card p-8 hover:shadow-xl transition duration-300 text-white relative overflow-hidden group">
+                    <div class="absolute inset-0 bg-gradient-to-br from-primary-500/10 to-accent-500/10 opacity-0 group-hover:opacity-100 transition duration-300"></div>
+                    <div class="w-14 h-14 bg-accent-500 rounded-full flex items-center justify-center mb-6 relative z-10">
+                        <i data-feather="cpu" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3 text-primary-600 relative z-10">Optimalizovaný výkon</h3>
+                    <p class="text-gray-300 text-sm relative z-10">Vysokokvalitní serverová infrastruktura zajišťuje plynulou hru s minimálním lagem.</p>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="glass-card p-8 hover:shadow-xl transition duration-300 text-white relative overflow-hidden group">
+                    <img src="https://huggingface.co/spaces/lxxroy/fivem-elite-haven/resolve/main/images/gtaonline-the-criminal-enterprises-gunrunner-artwork-png.png" 
+                         alt="GTA Community" 
+                         class="absolute inset-0 w-full h-full object-cover opacity-0 group-hover:opacity-20 transition duration-500">
+                    <div class="w-14 h-14 bg-accent-500 rounded-full flex items-center justify-center mb-6 relative z-10">
+                        <i data-feather="users" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3 text-primary-600 relative z-10">Aktivní komunita</h3>
+                    <p class="text-gray-300 text-sm relative z-10">Přidejte se k stovkám hráčů v našem imerzivním roleplay zážitku.</p>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="glass-card p-8 hover:shadow-xl transition duration-300 text-white relative overflow-hidden group">
+                    <img src="https://huggingface.co/spaces/lxxroy/fivem-elite-haven/resolve/main/images/gtaonline-arenawar-artworkpng.png" 
+                         alt="GTA Premium" 
+                         class="absolute inset-0 w-full h-full object-cover opacity-0 group-hover:opacity-20 transition duration-500">
+                    <div class="w-14 h-14 bg-accent-500 rounded-full flex items-center justify-center mb-6 relative z-10">
+                        <i data-feather="award" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-3 text-primary-600 relative z-10">Prémiový zážitek</h3>
+                    <p class="text-gray-300 text-sm relative z-10">Vlastní scripty a funkce, které posunou váš roleplay na vyšší úroveň.</p>
+                </div>
+            </div>
+</div>
+    </div>
+    <!-- Server Stats -->
+    <div class="py-20 bg-gray-800 text-white" style="text-shadow: 0 0 8px rgba(255,255,255,0.2);">
+<div class="container mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-4xl font-bold mb-2 text-accent-500">100+</div>
+                    <div class="opacity-80">Denních hráčů</div>
+</div>
+                <div>
+                    <div class="text-4xl font-bold mb-2 text-accent-500">24/7</div>
+                    <div class="opacity-80">Dostupnost</div>
+</div>
+                <div>
+                    <div class="text-4xl font-bold mb-2 text-accent-500">50+</div>
+                    <div class="opacity-80">Vlastních scriptů</div>
+</div>
+                <div>
+                    <div class="text-4xl font-bold mb-2 text-accent-500">1K+</div>
+                    <div class="opacity-80">Členů Discordu</div>
+</div>
+            </div>
+        </div>
+    </div>
+    <!-- CTA Section -->
+    <div class="py-20 bg-gray-800" style="text-shadow: 0 0 8px rgba(255,255,255,0.2);">
+<div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-2xl font-bold mb-6 text-primary-600">Připraveni se připojit?</h2>
+                <p class="text-lg mb-10 text-gray-300">Připojte se nyní a začněte svou roleplay cestu v našem imerzivním světě.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="fivem://connect/server-address" class="bg-accent-500 hover:bg-accent-600 text-white font-bold py-4 px-8 rounded-lg flex items-center justify-center transition duration-300">
+                        <i data-feather="play" class="w-5 h-5 mr-2"></i> Připojit se
+</a>
+                    <a href="https://discord.gg/vN2J3ar9Ct" target="_blank" class="border border-primary-500 text-primary-600 hover:bg-primary-500 hover:text-white font-bold py-4 px-8 rounded-lg flex items-center justify-center transition duration-300">
+                        <i data-feather="message-circle" class="w-5 h-5 mr-2"></i> Discord
+</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12" style="text-shadow: 0 0 8px rgba(255,255,255,0.2);">
+<div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="text-2xl font-bold mb-2">Evernity</div>
+                    <div class="opacity-70">Nejlepší GTA V roleplay zážitek</div>
+</div>
+                <div class="flex space-x-6">
+                    <a href="https://discord.gg/vN2J3ar9Ct" target="_blank" class="hover:text-accent-500 transition duration-300">
+                        <i data-feather="message-circle" class="w-6 h-6"></i>
+                    </a>
+                    <a href="#" class="hover:text-accent-500 transition duration-300">
+                        <i data-feather="twitter" class="w-6 h-6"></i>
+                    </a>
+                    <a href="#" class="hover:text-accent-500 transition duration-300">
+                        <i data-feather="instagram" class="w-6 h-6"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-opacity-20 mt-8 pt-8 text-center opacity-70 text-sm">
+                &copy; 2025 Evernity. Všechna práva vyhrazena.
+</div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+        
+        // Simple animation for elements
+        document.addEventListener('DOMContentLoaded', function() {
+            const elements = document.querySelectorAll('h1, h2, h3, p, .glass-card, a');
+            elements.forEach((el, index) => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+                el.style.transitionDelay = `${index * 0.1}s`;
+                
+                setTimeout(() => {
+                    el.style.opacity = '1';
+                    el.style.transform = 'translateY(0)';
+                }, 100);
+            });
+        });
+    </script>
+</body>
+</html>
